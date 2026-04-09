@@ -1,0 +1,8 @@
+{
+  "name": "Scripto Builder",
+  "description": "A professional-grade screenplay writing platform with industry-standard formatting, cloud-sync, PDF export, and Gemini-powered AI writing assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
